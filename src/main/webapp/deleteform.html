@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff512f,#dd2476);
+}
+.card{
+    background:white;
+    padding:30px;
+    width:350px;
+    border-radius:15px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>Cancel Metro Pass</h2>
+<form method="POST" action="/webapp-50/delete.do">
+<input name="passId" placeholder="Pass ID">
+<button>Cancel</button>
+</form>
+</div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Update Metro Pass</title>
+
+<style>
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI", Arial, sans-serif;
+}
+
+/* PAGE BACKGROUND */
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#0f4c81,#1cb5e0);
+}
+
+/* CARD */
+.card{
+  width:420px;
+  background:#ffffff;
+  padding:35px 40px;
+  border-radius:16px;
+  box-shadow:0 25px 50px rgba(0,0,0,0.25);
+}
+
+/* TITLE */
+.card h2{
+  text-align:center;
+  color:#0f4c81;
+  margin-bottom:25px;
+  font-size:26px;
+}
+
+/* FORM GROUP */
+.form-group{
+  margin-bottom:18px;
+}
+
+label{
+  display:block;
+  margin-bottom:6px;
+  font-weight:600;
+  color:#333;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  font-size:15px;
+}
+
+input:focus{
+  outline:none;
+  border-color:#1cb5e0;
+  box-shadow:0 0 5px rgba(28,181,224,0.5);
+}
+
+/* BUTTON */
+button{
+  width:100%;
+  margin-top:10px;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(90deg,#0f4c81,#1cb5e0);
+  color:white;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  opacity:0.9;
+  transform:translateY(-1px);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>Update Metro Pass</h2>
+
+  <form method="POST" action="update.do">
+
+    <div class="form-group">
+      <label>Pass ID</label>
+      <input type="number" name="passId" required>
+    </div>
+
+    <div class="form-group">
+      <label>Passenger Name</label>
+      <input type="text" name="name" required>
+    </div>
+
+    <div class="form-group">
+      <label>Pass Type</label>
+      <input type="text" name="type" placeholder="Monthly / Weekly" required>
+    </div>
+
+    <div class="form-group">
+      <label>Amount</label>
+      <input type="number" name="amount" step="0.01" required>
+    </div>
+
+    <button type="submit">🔄 Update Pass</button>
+  </form>
+</div>
+
+</body>
+</html>

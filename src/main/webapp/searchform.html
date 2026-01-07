@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(120deg,#2193b0,#6dd5ed);
+}
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    width:350px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>Search Metro Pass</h2>
+<form method="POST" action="/webapp-50/search.do">
+<input name="passId" placeholder="Enter Pass ID">
+<button>Search</button>
+</form>
+</div>
+</body>
+</html>

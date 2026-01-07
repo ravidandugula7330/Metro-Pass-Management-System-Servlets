@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Apply Metro Pass</title>
+<style>
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#43cea2,#185a9d);
+    font-family:Segoe UI;
+}
+.card{
+    background:white;
+    padding:35px;
+    width:420px;
+    border-radius:15px;
+}
+input,button{
+    width:100%;
+    padding:12px;
+    margin-top:12px;
+    border-radius:8px;
+}
+button{
+    background:#185a9d;
+    color:white;
+    border:none;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h2>Apply Metro Pass</h2>
+<form method="post" action="add.do">
+    <input name="passId" placeholder="Pass ID" required>
+    <input name="name" placeholder="Passenger Name" required>
+    <input name="type" placeholder="Pass Type" required>
+    <input name="amount" placeholder="Amount" required>
+    <button>Add Pass</button>
+</form>
+
+</div>
+</body>
+</html>
